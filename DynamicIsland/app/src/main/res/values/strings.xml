@@ -1,0 +1,4 @@
+<resources>
+  <string name="app_name">Dynamic Island</string>
+  <string name="desc">Draws the island over the status bar and shows new notifications and charging status in it. Nothing leaves your phone.</string>
+</resources>
