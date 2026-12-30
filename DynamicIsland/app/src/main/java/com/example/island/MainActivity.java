@@ -22,8 +22,14 @@ public class MainActivity extends Activity {
                 startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)));
         root.addView(enable);
 
-        addSlider(root, prefs, "Vertical position", "y", 100, 8);
-        addSlider(root, prefs, "Width", "w", 250, 120);
+        Button access = new Button(this);
+        access.setText("Allow notifications and music");
+        access.setOnClickListener(v ->
+                startActivity(new Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS)));
+        root.addView(access);
+        addSlider(root, prefs, "Vertical position", "y", 100, 6);
+        addSlider(root, prefs, "Width", "w2", 320, 190);
+        addSlider(root, prefs, "Height", "h", 70, 42);
         setContentView(root);
     }
 
